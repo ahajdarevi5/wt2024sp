@@ -1,0 +1,114 @@
+[
+  {
+    "id": 1,
+    "tip_nekretnine": "Stan",
+    "naziv": "Useljiv stan Sarajevo",
+    "kvadratura": 58,
+    "cijena": 232000,
+    "tip_grijanja": "plin",
+    "lokacija": "Novo Sarajevo",
+    "godina_izgradnje": 2019,
+    "datum_objave": "01.10.2023.",
+    "opis": "Sociis natoque penatibus.",
+    "upiti": [
+      {
+        "korisnik_id": 1,
+        "tekst_upita": "Nullam eu pede mollis pretium."
+      },
+      {
+        "korisnik_id": 2,
+        "tekst_upita": "Phasellus viverra nulla."
+      },
+      {
+        "korisnik_id": 3,
+        "tekst_upita": "aaa"
+      },
+      {
+        "korisnik_id": 3,
+        "tekst_upita": "bbbbbbbbbbbbbbb?"
+      },
+      {
+        "korisnik_id": 3,
+        "tekst_upita": "cccccccccccccccccccccccccccc"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "tip_nekretnine": "Poslovni prostor",
+    "naziv": "Mali poslovni prostor",
+    "kvadratura": 20,
+    "cijena": 70000,
+    "tip_grijanja": "struja",
+    "lokacija": "Centar",
+    "godina_izgradnje": 2005,
+    "datum_objave": "20.08.2023.",
+    "opis": "Magnis dis parturient montes.",
+    "upiti": [
+      {
+        "korisnik_id": 2,
+        "tekst_upita": "Integer tincidunt."
+      },
+      {
+        "korisnik_id": 3,
+        "tekst_upita": "Da li je nekretnina još dostupna?"
+      },
+      {
+        "korisnik_id": 4,
+        "tekst_upita": "Da li je baza povezana?"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "tip_nekretnine": "Kuća",
+    "naziv": "Porodična kuća",
+    "kvadratura": 140,
+    "cijena": 430000,
+    "tip_grijanja": "centralno",
+    "lokacija": "Novi Grad",
+    "godina_izgradnje": 2015,
+    "datum_objave": "13.12.2023.",
+    "opis": "Magnis dis parturient montes.",
+    "upiti": [
+      {
+        "korisnik_id": 1,
+        "tekst_upita": "Nullam eu pede mollis pretium."
+      },
+      {
+        "korisnik_id": 2,
+        "tekst_upita": "Phasellus viverra nulla."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "tip_nekretnine": "Stan",
+    "naziv": "Useljiv stan Sarajevo",
+    "kvadratura": 30,
+    "cijena": 130000,
+    "tip_grijanja": "struja",
+    "lokacija": "Novo Sarajevo",
+    "godina_izgradnje": 2013,
+    "datum_objave": "11.12.2023.",
+    "opis": "Magnis dis parturient montes.",
+    "upiti": [
+      {
+        "korisnik_id": 3,
+        "tekst_upita": "Upit pod brojem 1?"
+      },
+      {
+        "korisnik_id": 2,
+        "tekst_upita": "Upit broj 2?"
+      },
+      {
+        "korisnik_id": 1,
+        "tekst_upita": "Jos jedan upit broj 3?"
+      },
+      {
+        "korisnik_id": 3,
+        "tekst_upita": "Dodatni upit korisnika 3?"
+      }
+    ]
+  }
+]
